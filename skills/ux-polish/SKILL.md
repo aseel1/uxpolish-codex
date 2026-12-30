@@ -1,6 +1,6 @@
 ---
 name: ux-polish
-description: "Use only when the user explicitly asks to polish a component or storefront. Refines an existing component or storefront with light, balanced or redesign scope, preserves commercial facts and verifies interactions."
+description: "Improves the UX and UI of an existing page, component or online store with light, balanced or redesign scope, preserves commercial facts and verifies interactions. Use only when the user explicitly asks to polish or improve one."
 ---
 
 # Polish an existing component

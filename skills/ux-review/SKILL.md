@@ -1,6 +1,6 @@
 ---
 name: ux-review
-description: "Use only when the user explicitly asks for a read-only UX review. Reviews a named UI component or the changed screens without modifying any project file."
+description: "Read-only UX and UI review (usability audit) of a page, component, flow or the changed screens, with file and line evidence and a suggested fix for each finding. Use only when the user explicitly asks for a UX review or audit. Never modifies project files."
 ---
 
 # Review only
